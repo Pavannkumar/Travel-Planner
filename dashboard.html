@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planning Web App - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Header Section - Reused for consistency -->
+    <header class="main-header">
+        <div class="logo">
+            <h1>Travel Planner</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li id="auth-nav-item"><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-main-content">
+        <section class="dashboard-welcome">
+            <h2>Welcome, <span id="user-name">Traveler</span>!</h2>
+            <p>Manage your trips, view past adventures, and plan your next journey.</p>
+        </section>
+
+        <section class="dashboard-section current-reservations">
+            <h3>Current Reservations</h3>
+            <div id="current-reservations-container" class="reservations-container">
+                <!-- Current reservations will be dynamically loaded here -->
+                <p class="no-data-message">No active reservations found.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section past-travels">
+            <h3>Past Travels</h3>
+            <div id="past-travels-container" class="reservations-container">
+                <!-- Past travels will be dynamically loaded here -->
+                <p class="no-data-message">No past travels recorded.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section saved-searches">
+            <h3>Saved Searches</h3>
+            <div id="saved-searches-container" class="saved-searches-container">
+                <!-- Saved searches will be dynamically loaded here -->
+                <p class="no-data-message">No saved searches.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section airport-suggestions">
+            <h3>Smart Airport Suggestions</h3>
+            <div id="airport-suggestions-container" class="suggestions-container">
+                <!-- Suggested airports for savings will be dynamically loaded here -->
+                <p class="no-data-message">No airport suggestions available based on your past activities.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section personal-preferences">
+            <h3>Personal Preferences</h3>
+            <div class="preferences-container">
+                <p>Update your travel preferences to get more personalized recommendations.</p>
+                <button class="edit-preferences-btn">Edit Preferences</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Main Footer Section - Reused for consistency -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Travel Planner. All rights reserved.</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file specific to this page -->
+    <script src="auth.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

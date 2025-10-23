@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planning Web App - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Header Section -->
+    <header class="main-header">
+        <div class="logo">
+            <h1>Travel Planner</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="auth-nav-item"><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Search Form -->
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1>Start Your Next Adventure</h1>
+            <p>Find the best deals on flights and accommodations.</p>
+
+            <form class="search-form">
+                <div class="form-group">
+                    <label for="departure">Departure City</label>
+                    <input type="text" id="departure" name="departure" placeholder="e.g., London" required>
+                </div>
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <input type="text" id="destination" name="destination" placeholder="e.g., Paris" required>
+                </div>
+                <div class="form-group">
+                    <label for="dates">Dates</label>
+                    <!-- Input type changes to 'date' on focus for date picker functionality -->
+                    <input type="text" id="dates" name="dates" placeholder="Select your dates" onfocus="(this.type='date')" onblur="(this.type='text')" required>
+                </div>
+                <button type="submit" class="search-btn">Search Flights</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Popular Destinations Section -->
+    <section class="destinations-section">
+        <h2>Popular Destinations</h2>
+        <div class="destination-cards">
+            <!-- Example Destination Card 1 -->
+            <div class="card">
+                <!-- Placeholder image for demonstration -->
+                <img src="https://placehold.co/300x200/285E8C/FFFFFF?text=Paris" alt="Paris">
+                <h3>Paris</h3>
+                <p>The City of Love, famous for its iconic Eiffel Tower and rich history.</p>
+            </div>
+            <!-- Example Destination Card 2 -->
+            <div class="card">
+                <!-- Placeholder image for demonstration -->
+                <img src="https://placehold.co/300x200/2ecc71/FFFFFF?text=Tokyo" alt="Tokyo">
+                <h3>Tokyo</h3>
+                <p>A vibrant metropolis blending traditional culture with futuristic technology.</p>
+            </div>
+            <!-- Example Destination Card 3 -->
+            <div class="card">
+                <!-- Placeholder image for demonstration -->
+                <img src="https://placehold.co/300x200/e67e22/FFFFFF?text=Rio" alt="Rio de Janeiro">
+                <h3>Rio de Janeiro</h3>
+                <p>Stunning beaches, vibrant carnivals, and breathtaking mountain views.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Travel Planner. All rights reserved.</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

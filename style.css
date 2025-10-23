@@ -1,0 +1,1423 @@
+/* Basic Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f8ff; /* Lighter, more airy background */
+    color: #2c3e50; /* Darker text for better contrast */
+}
+
+/* Header Styling */
+.main-header {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* More pronounced shadow */
+    border-radius: 0 0 15px 15px; /* More rounded corners */
+}
+
+.logo h1 {
+    font-size: 1.8rem; /* Slightly larger logo */
+    color: #2980b9; /* A vibrant blue */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem; /* More spacing */
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600; /* Bolder navigation links */
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+    padding: 0.6rem 1rem;
+    border-radius: 8px; /* More rounded nav items */
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #ffffff; /* White text on hover/active */
+    background-color: #3498db; /* Vibrant blue background */
+    transform: translateY(-3px); /* Lift effect on hover */
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3); /* Shadow for active/hover */
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://placehold.co/1500x800/285E8C/FFFFFF?text=Your+Adventure+Awaits') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 8rem 1rem; /* More vertical padding */
+    position: relative;
+    border-radius: 15px; /* More rounded hero section */
+    margin: 1.5rem; /* More margin */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* Stronger shadow */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 3.8rem; /* Larger, more impactful heading */
+    margin-bottom: 1.2rem;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6); /* More prominent shadow */
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 1.4rem; /* Larger sub-text */
+    margin-bottom: 2.5rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.search-form { /* This is the home page search form */
+    background-color: rgba(255, 255, 255, 0.98); /* Almost opaque white */
+    padding: 2rem; /* More padding */
+    border-radius: 15px; /* More rounded */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.8rem; /* More spacing */
+    max-width: 950px; /* Wider form */
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); /* Stronger shadow */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form-group label {
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 0.6rem; /* More space below label */
+    font-size: 1.05rem;
+}
+
+.form-group input {
+    border: 2px solid #aed6f1; /* Thicker, softer border */
+    padding: 0.9rem; /* More padding */
+    border-radius: 8px; /* More rounded */
+    font-size: 1.05rem;
+    width: 220px; /* Slightly wider inputs */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #3498db; /* Focus color matches theme */
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.3); /* Stronger focus shadow */
+    outline: none;
+}
+
+.search-btn {
+    background: linear-gradient(45deg, #3498db, #2ecc71); /* Gradient button */
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem; /* More padding */
+    border-radius: 10px; /* More rounded */
+    font-size: 1.1rem; /* Larger font */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    align-self: flex-end;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+}
+
+.search-btn:hover {
+    background: linear-gradient(45deg, #2ecc71, #3498db); /* Reverse gradient on hover */
+    transform: translateY(-4px); /* More pronounced lift */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Destinations Section Styling */
+.destinations-section {
+    padding: 5rem 2rem; /* More padding */
+    text-align: center;
+    background-color: #ffffff;
+    margin: 1.5rem; /* More margin */
+    border-radius: 15px; /* More rounded */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Consistent shadow */
+}
+
+.destinations-section h2 {
+    font-size: 2.5rem; /* Larger heading */
+    margin-bottom: 2.5rem;
+    color: #2980b9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.destination-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.5rem; /* More spacing between cards */
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 15px; /* More rounded */
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18); /* Stronger shadow */
+    overflow: hidden;
+    width: 320px; /* Slightly wider cards */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #e0e0e0; /* Subtle border */
+}
+
+.card:hover {
+    transform: translateY(-12px); /* More pronounced lift */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25); /* Even stronger shadow on hover */
+}
+
+.card img {
+    width: 100%;
+    height: 220px; /* Slightly taller images */
+    object-fit: cover;
+    border-bottom: 2px solid #f0f0f0; /* Thicker border */
+}
+
+.card h3 {
+    padding: 1.2rem 1.2rem 0.6rem; /* More padding */
+    font-size: 1.4rem; /* Larger heading */
+    color: #333;
+}
+
+.card p {
+    padding: 0 1.2rem 1.2rem; /* More padding */
+    font-size: 1rem; /* Slightly larger text */
+    color: #666;
+}
+
+/* Footer Styling */
+.main-footer {
+    background-color: #2c3e50; /* Darker, more substantial footer */
+    color: #fff;
+    padding: 2.5rem; /* More padding */
+    text-align: center;
+    border-radius: 15px 15px 0 0; /* More rounded */
+    margin: 1.5rem 1.5rem 0 1.5rem;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #3498db; /* Footer link hover matches theme */
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR SEARCH PAGE */
+/* -------------------------------------------------------------------------- */
+
+.search-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-form-section h2, .search-results-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+    color: #2980b9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.detailed-search-form {
+    background-color: #ecf0f1; /* Lighter background for the form */
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    max-width: 950px;
+    margin: 0 auto 3.5rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.8rem;
+    justify-content: space-between;
+}
+
+.detailed-search-form .form-group {
+    flex: 1;
+    min-width: 280px; /* Slightly larger min-width */
+}
+
+.detailed-search-form input[type="text"],
+.detailed-search-form input[type="number"],
+.detailed-search-form input[type="date"] {
+    width: 100%;
+    padding: 0.9rem;
+    border: 2px solid #aed6f1;
+    border-radius: 8px;
+    font-size: 1.05rem;
+}
+
+.detailed-search-form input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+.smart-airport-optimization small {
+    display: block;
+    margin-top: 0.6rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.search-submit-btn {
+    background: linear-gradient(45deg, #2ecc71, #27ae60); /* Green gradient for search */
+    color: #fff;
+    border: none;
+    padding: 1.1rem 2.2rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    align-self: center;
+    width: fit-content;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.search-submit-btn:hover {
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Search Results Section */
+.search-results-section {
+    padding: 2.5rem 0;
+}
+
+.results-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Wider columns */
+    gap: 2rem; /* More gap */
+    justify-content: center;
+}
+
+.result-card {
+    background-color: #fff;
+    border-radius: 12px; /* More rounded */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+    padding: 1.8rem; /* More padding */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.result-card:hover {
+    transform: translateY(-8px); /* More pronounced lift */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+.result-card h3 {
+    color: #2980b9;
+    margin-bottom: 0.9rem;
+    font-size: 1.5rem; /* Larger heading */
+}
+
+.result-card p {
+    margin-bottom: 0.6rem;
+    font-size: 1rem; /* Slightly larger text */
+}
+
+.result-card strong {
+    color: #333;
+}
+
+.optimization-note {
+    font-style: italic;
+    color: #e67e22; /* Orange for notes */
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    border-top: 1px dashed #ccc; /* Thicker dashed border */
+}
+
+.book-btn {
+    background: linear-gradient(45deg, #3498db, #2980b9); /* Blue gradient for book button */
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 1.2rem;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.book-btn:hover {
+    background: linear-gradient(45deg, #2980b9, #3498db);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Loading Indicator */
+.loading-spinner {
+    border: 5px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #3498db; /* Blue spinner */
+    border-radius: 50%;
+    width: 50px; /* Larger spinner */
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 3rem auto;
+    display: block;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.no-results {
+    text-align: center;
+    color: #666;
+    font-size: 1.2rem;
+    padding: 2.5rem;
+    background-color: #ecf0f1;
+    border-radius: 12px;
+    margin-top: 2.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Responsive Design for Search Page */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 1.2rem;
+    }
+
+    .detailed-search-form .form-group {
+        min-width: unset;
+    }
+
+    .search-submit-btn {
+        width: 100%;
+    }
+
+    .results-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-main-content {
+        padding: 1.5rem;
+    }
+
+    .search-form-section h2, .search-results-section h2 {
+        font-size: 2rem;
+    }
+
+    .detailed-search-form {
+        padding: 1.5rem;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR BOOKING PAGE */
+/* -------------------------------------------------------------------------- */
+
+.booking-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.booking-details-section {
+    width: 100%;
+    max-width: 850px; /* Wider section */
+    text-align: center;
+}
+
+.booking-details-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+    color: #2980b9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.booking-details-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.booking-card {
+    background-color: #ecf0f1;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    text-align: left;
+    border: 1px solid #dcdcdc;
+    width: 100%;
+    max-width: 500px;
+}
+
+.booking-card h3 {
+    color: #2980b9;
+    margin-bottom: 1.2rem;
+    font-size: 1.8rem; /* Larger heading */
+    text-align: center;
+}
+
+.booking-card p {
+    margin-bottom: 0.6rem;
+    font-size: 1.05rem;
+}
+
+.booking-card strong {
+    color: #333;
+}
+
+.confirm-btn {
+    background: linear-gradient(45deg, #2ecc71, #27ae60);
+    color: #fff;
+    border: none;
+    padding: 1.2rem 2.5rem;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    width: 100%;
+    margin-top: 1.8rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: inline-block;
+}
+
+.confirm-btn:hover {
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.error-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #e74c3c; /* Red for error messages */
+    padding: 2rem;
+    background-color: #fce4e4;
+    border: 1px solid #e74c3c;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 500px;
+}
+
+/* Responsive Design for Booking Page */
+@media (max-width: 768px) {
+    .booking-main-content {
+        padding: 1.5rem;
+    }
+
+    .booking-details-section h2 {
+        font-size: 2rem;
+    }
+
+    .booking-card {
+        padding: 1.8rem;
+    }
+
+    .booking-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .confirm-btn {
+        font-size: 1.2rem;
+        padding: 1rem 2rem;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR DASHBOARD PAGE */
+/* -------------------------------------------------------------------------- */
+
+.dashboard-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem; /* More spacing between sections */
+}
+
+.dashboard-welcome {
+    text-align: center;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid #eee; /* Thicker border */
+}
+
+.dashboard-welcome h2 {
+    font-size: 3rem; /* Larger welcome heading */
+    color: #2980b9;
+    margin-bottom: 0.8rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-welcome p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.dashboard-section {
+    background-color: #ecf0f1;
+    border-radius: 15px;
+    padding: 2rem; /* More padding */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dcdcdc;
+}
+
+.dashboard-section h3 {
+    font-size: 2rem;
+    color: #2980b9;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #aed6f1; /* Thicker, softer border */
+    padding-bottom: 0.8rem;
+}
+
+.reservations-container,
+.saved-searches-container,
+.suggestions-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Wider columns */
+    gap: 1.5rem; /* More gap */
+}
+
+.reservation-card, .saved-search-card, .suggestion-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px; /* More rounded */
+    padding: 1.5rem; /* More padding */
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08); /* Stronger shadow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reservation-card:hover, .saved-search-card:hover, .suggestion-card:hover {
+    transform: translateY(-5px); /* More pronounced lift */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.reservation-card h4, .saved-search-card h4, .suggestion-card h4 {
+    font-size: 1.25rem; /* Larger heading */
+    color: #333;
+    margin-bottom: 0.6rem;
+}
+
+.reservation-card p, .saved-search-card p, .suggestion-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 0.4rem;
+}
+
+.reservation-card .status {
+    font-weight: bold;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+.status.confirmed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status.pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.view-details-btn, .view-search-btn, .edit-preferences-btn {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.view-details-btn:hover, .view-search-btn:hover, .edit-preferences-btn:hover {
+    background: linear-gradient(45deg, #2980b9, #3498db);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.personal-preferences .preferences-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+}
+
+.personal-preferences p {
+    font-size: 1.05rem;
+    color: #333;
+}
+
+.no-data-message {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 1.5rem;
+    width: 100%;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive adjustments for Dashboard */
+@media (max-width: 768px) {
+    .dashboard-welcome h2 {
+        font-size: 2.2rem;
+    }
+
+    .dashboard-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .reservations-container,
+    .saved-searches-container,
+    .suggestions-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-welcome h2 {
+        font-size: 2rem;
+    }
+    .dashboard-section {
+        padding: 1.5rem;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR ABOUT PAGE */
+/* -------------------------------------------------------------------------- */
+
+.about-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 2.5rem 0;
+    background-color: #e7f0ff;
+    border-radius: 15px;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-hero h2 {
+    font-size: 3rem;
+    color: #2980b9;
+    margin-bottom: 1.2rem;
+}
+
+.about-hero p {
+    font-size: 1.3rem;
+    color: #555;
+}
+
+.about-section {
+    padding: 2rem;
+    background-color: #ecf0f1;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #dcdcdc;
+}
+
+.about-section h3 {
+    font-size: 2.2rem;
+    color: #2980b9;
+    margin-bottom: 1.8rem;
+    border-bottom: 3px solid #aed6f1;
+    padding-bottom: 0.8rem;
+}
+
+.about-section p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 1.2rem;
+}
+
+.key-features-section .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.feature-item {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.feature-item h4 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 0.8rem;
+}
+
+.feature-item p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Responsive adjustments for About Page */
+@media (max-width: 768px) {
+    .about-hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .about-hero p {
+        font-size: 1.1rem;
+    }
+
+    .about-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-main-content {
+        padding: 1.5rem;
+    }
+
+    .about-hero {
+        padding: 2rem 0.8rem;
+    }
+
+    .about-hero h2 {
+        font-size: 2rem;
+    }
+
+    .about-section {
+        padding: 1.5rem;
+    }
+
+    .about-section h3 {
+        font-size: 1.6rem;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR CONTACT PAGE */
+/* -------------------------------------------------------------------------- */
+
+.contact-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-hero {
+    text-align: center;
+    padding: 2.5rem 0;
+    background-color: #e7f0ff;
+    border-radius: 15px;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-hero h2 {
+    font-size: 3rem;
+    color: #2980b9;
+    margin-bottom: 1.2rem;
+}
+
+.contact-hero p {
+    font-size: 1.3rem;
+    color: #555;
+}
+
+.contact-form-section, .contact-info-section {
+    padding: 2rem;
+    background-color: #ecf0f1;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #dcdcdc;
+}
+
+.contact-form-section h3, .contact-info-section h3 {
+    font-size: 2.2rem;
+    color: #2980b9;
+    margin-bottom: 1.8rem;
+    border-bottom: 3px solid #aed6f1;
+    padding-bottom: 0.8rem;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.contact-form .form-group label {
+    font-weight: bold;
+    margin-bottom: 0.6rem;
+    color: #333;
+    font-size: 1.05rem;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 2px solid #aed6f1;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px; /* Taller textarea */
+}
+
+.contact-form .full-width {
+    width: 100%;
+}
+
+.submit-message-btn {
+    background: linear-gradient(45deg, #2ecc71, #27ae60);
+    color: #fff;
+    border: none;
+    padding: 1.1rem 2.2rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    align-self: center;
+    width: fit-content;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.submit-message-btn:hover {
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.contact-item {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-item h4 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.contact-item h4 svg {
+    color: #3498db; /* Icon color matches theme */
+    width: 28px; /* Larger icons */
+    height: 28px;
+}
+
+.contact-item p {
+    font-size: 1.05rem;
+    color: #666;
+    margin-bottom: 0;
+}
+
+.contact-item a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for Contact Page */
+@media (max-width: 768px) {
+    .contact-hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .contact-hero p {
+        font-size: 1.1rem;
+    }
+
+    .contact-form-section h3, .contact-info-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .contact-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .submit-message-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-main-content {
+        padding: 1.5rem;
+    }
+
+    .contact-hero {
+        padding: 2rem 0.8rem;
+    }
+
+    .contact-hero h2 {
+        font-size: 2rem;
+    }
+
+    .contact-form-section, .contact-info-section {
+        padding: 1.5rem;
+    }
+
+    .contact-form-section h3, .contact-info-section h3 {
+        font-size: 1.6rem;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* NEW STYLES FOR LOGIN/SIGNUP PAGE */
+/* -------------------------------------------------------------------------- */
+
+.login-main-content {
+    padding: 2.5rem 1.5rem;
+    margin: 1.5rem;
+    background-color: #f0f8ff; /* Light background for the main content area */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 180px); /* Adjust height based on header/footer */
+}
+
+.auth-container {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px; /* Wider container */
+    padding: 2.5rem; /* More padding */
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+.auth-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem; /* More space */
+    border-bottom: 2px solid #eee; /* Thicker border */
+}
+
+.tab-button {
+    background: none;
+    border: none;
+    padding: 1rem 1.8rem; /* More padding */
+    font-size: 1.2rem; /* Larger font */
+    font-weight: 700; /* Bolder */
+    color: #777;
+    cursor: pointer;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 4px solid transparent; /* Thicker active indicator */
+}
+
+.tab-button.active {
+    color: #3498db;
+    border-bottom-color: #3498db;
+}
+
+.tab-button:hover:not(.active) {
+    color: #2980b9;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* More space between form groups */
+}
+
+.auth-form h3 {
+    font-size: 2rem; /* Larger heading */
+    color: #2980b9;
+    margin-bottom: 2rem;
+}
+
+.auth-form .form-group {
+    text-align: left;
+}
+
+.auth-form .form-group label {
+    font-weight: bold;
+    margin-bottom: 0.6rem;
+    display: block;
+    color: #333;
+    font-size: 1.05rem;
+}
+
+.auth-form input[type="email"],
+.auth-form input[type="password"],
+.auth-form input[type="text"] {
+    width: 100%;
+    padding: 1rem; /* More padding */
+    border: 2px solid #aed6f1;
+    border-radius: 10px; /* More rounded */
+    font-size: 1.1rem; /* Larger font */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-form input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 5px rgba(52, 152, 219, 0.3); /* Stronger focus shadow */
+    outline: none;
+}
+
+.auth-submit-btn {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: #fff;
+    border: none;
+    padding: 1.2rem 2rem;
+    border-radius: 10px;
+    font-size: 1.25rem; /* Larger font */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.auth-submit-btn:hover {
+    background: linear-gradient(45deg, #2980b9, #3498db);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.auth-switch {
+    margin-top: 2rem; /* More space */
+    font-size: 1rem;
+    color: #666;
+}
+
+.auth-switch a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive adjustments for Login/Signup Page */
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 2rem;
+        margin: 1rem;
+    }
+
+    .auth-form h3 {
+        font-size: 1.8rem;
+    }
+
+    .tab-button {
+        font-size: 1.1rem;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .auth-submit-btn {
+        font-size: 1.1rem;
+        padding: 1rem 1.5rem;
+    }
+}
+/* Add these styles to your existing CSS file */
+
+/* Modal Backdrop */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.6); /* Black w/ opacity */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+/* Modal Content Box */
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto; /* 10% from the top and centered */
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    text-align: center;
+    animation: fadeInModal 0.3s ease-out;
+}
+
+/* Modal Close Button */
+.close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+/* Modal Body Content */
+.modal-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.modal-body h3 {
+    font-size: 2rem;
+    color: #27ae60; /* Green for success */
+    margin-bottom: 0.5rem;
+}
+
+.modal-body p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.modal-close-btn {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: #fff;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modal-close-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Checkmark animation */
+.checkmark {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: block;
+    stroke-width: 4;
+    stroke: #fff;
+    stroke-miterlimit: 10;
+    margin: 0 auto;
+    box-shadow: inset 0px 0px 0px #27ae60;
+    animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+
+.checkmark__circle {
+    stroke-dasharray: 166;
+    stroke-dashoffset: 166;
+    stroke-width: 4;
+    stroke-miterlimit: 10;
+    stroke: #27ae60;
+    fill: none;
+    animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark__check {
+    transform-origin: 50% 50%;
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+    100% {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes scale {
+    0%, 100% {
+        transform: none;
+    }
+    50% {
+        transform: scale3d(1.1, 1.1, 1);
+    }
+}
+
+@keyframes fill {
+    100% {
+        box-shadow: inset 0px 0px 0px 50px #27ae60;
+    }
+}
+
+@keyframes fadeInModal {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive adjustments for Modal */
+@media (max-width: 480px) {
+    .modal-content {
+        padding: 2rem;
+        margin: 5% auto;
+    }
+
+    .modal-body h3 {
+        font-size: 1.5rem;
+    }
+
+    .modal-body p {
+        font-size: 1rem;
+    }
+}
